@@ -43,7 +43,7 @@ I am very excited to share this journey.
 
 ## Learning journey & records of my progress
 
-1. Week 15: 6th April
+1. Week 15 / 6 April - 10 April
 > __Part 0 Fundamentals of Web apps__
 - 
 
