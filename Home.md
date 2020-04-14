@@ -45,7 +45,15 @@ I am very excited to share this journey.
 
 1. Week 15 / 6 April - 10 April
 > __Part 0 Fundamentals of Web apps__
+- How webpage is loaded
+- How web and server communicates
+- what is really happening when I click one button?
+- How does the whole process work?
+- I read until DOM
+- I repeated how to create a new note using DOM
+
+2. Week 16 / 13 April - 17 April
+> __Part 0 Fundamentals of Web apps__
+- 14 April: I read the previous subjects a bit more and continued with Form and HTTP POST
 - 
-
-
 
